@@ -2,6 +2,8 @@
   <a href="https://whynotfilmss.site"><img src="assets/header-v6.svg" alt="hey, i'm deepak" width="880"></a>
 </p>
 
+<p align="center">hey, it's me, deepak / whynotdeepak. you can always find me on <a href="https://x.com/ideepakmn">x</a>, i'm just a dm away.</p>
+
 ### links
 
 <p align="center">
