@@ -32,7 +32,7 @@ lines = [
     "i film the founders you don't know yet.",
     "i build my own tools with ai. not a dev.",
     "2x cafe founder. one cloud kitchen.",
-    "recently got into vibe coding.",
+    "trying to learn what vibe coding is all about.",
 ]
 
 def nums(vals):  # join numbers compactly
@@ -124,6 +124,6 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 {''.join(caretels)}
 </svg>'''
 
-with open(os.path.join(OUT,"header-v5.svg"),"w") as f:
+with open(os.path.join(OUT,"header-v6.svg"),"w") as f:
     f.write(svg)
-print("wrote header-v5.svg", len(svg), "bytes")
+print("wrote header-v6.svg", len(svg), "bytes")
